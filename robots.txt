@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nobledomainrush.github.io/depressurizer-library-cleaner-and-categorizer-for-windows/sitemap.xml
